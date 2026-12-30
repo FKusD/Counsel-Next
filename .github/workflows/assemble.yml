@@ -1,0 +1,27 @@
+name: Verify and attach Players 17.13
+on:
+  push:
+    branches: [transfer-1713]
+    paths: ['parts/**']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch only this distribution commit
+        run: |
+          git init .
+          git fetch --depth=1 https://github.com/FKusD/Counsel-Next.git "$GITHUB_SHA"
+          git checkout FETCH_HEAD -- parts
+      - name: Reassemble and check exact bytes
+        run: |
+          cat parts/part-* > Counsel-Next-17.13-Players.zip
+          echo 'ebc59c81d78fc27a54319b8ef042bb9b4c290e14b0715f9c355ee5373ec7cba9  Counsel-Next-17.13-Players.zip' | sha256sum -c -
+      - name: Attach verified ZIP to the existing draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api repos/FKusD/Counsel-Next/releases/504300279 --jq '.draft')" = true
+          gh release upload v17.13-rc1 Counsel-Next-17.13-Players.zip --repo FKusD/Counsel-Next
