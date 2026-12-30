@@ -1,0 +1,21 @@
+# Counsel Next • Двор № 17
+
+Мод для Standard Procedures. Закрытое тестирование на шестерых.
+
+**[Скачать Players 17.13 RC1 · 342 МБ](https://github.com/FKusD/Counsel-Next/releases/download/v17.13-rc1/Counsel-Next-17.13-Players.zip)**  
+[Все версии](https://github.com/FKusD/Counsel-Next/releases) · [План трёх матчей](Counsel-17.13-Playtest.md)
+
+## Как запустить
+
+1. Установите Standard Procedures 1.0.9. Закройте игру.
+2. Если в каталоге игры есть `mods/Counsel` или `override.cfg`, сохраните их в отдельной папке и уберите из каталога игры.
+3. Распакуйте Players рядом с исполняемым файлом игры. Проверьте, что там появились `override.cfg` и `mods/Counsel/main.gd`.
+4. Создайте закрытое лобби Hostage с модами. Проверьте у всех шестерых версию 17.13. Протокол — `counsel-next/17.13`.
+
+Для удаления закройте игру, уберите установленные файлы и верните резервную копию. Игровой PCK остаётся без изменений.
+
+Кнопка **Code → Download ZIP** скачивает документацию. Для игры выберите архив **Players** в разделе **Releases**. Скачивание доступно участникам репозитория после входа в GitHub.
+
+SHA-256 архива Players
+
+`ebc59c81d78fc27a54319b8ef042bb9b4c290e14b0715f9c355ee5373ec7cba9`
