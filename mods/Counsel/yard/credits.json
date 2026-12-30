@@ -1,0 +1,104 @@
+{
+  "Tolik": {
+    "source": "Infinite, 3D Head Scan by Lee Perry-Smith, based on www.triplegangers.com",
+    "asset": "https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith",
+    "license": "Creative Commons Attribution 3.0 Unported",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "Cropped and reshaped scan for two fictional characters. Hair, clothing and accessories added. Colour and tangent maps recompressed. Runtime skin weights and poses added."
+  },
+  "Rolls Royce Silver Cloud": {
+    "author": "bluoppVR (https://sketchfab.com/bluoppVR)",
+    "asset": "https://sketchfab.com/3d-models/rolls-royce-silver-cloud-ad12592850754489896ba42fb4f2fe06",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Reduced tyre meshes, adjusted materials, separated hinged boot, added licence plates, carpet and interactive contents."
+  },
+  "Poly Haven": {
+    "assets": [
+      "https://polyhaven.com/a/ArmChair_01",
+      "https://polyhaven.com/a/metal_toolbox",
+      "https://polyhaven.com/a/metal_tool_chest",
+      "https://polyhaven.com/a/hanging_industrial_lamp",
+      "https://polyhaven.com/a/boombox",
+      "https://polyhaven.com/a/vintage_cabinet_01",
+      "https://polyhaven.com/a/vintage_wooden_drawer_01",
+      "https://polyhaven.com/a/vintage_suitcase",
+      "https://polyhaven.com/a/power_box_01",
+      "https://polyhaven.com/a/wooden_stool_01",
+      "https://polyhaven.com/a/painted_wooden_bench",
+      "https://polyhaven.com/a/metal_trash_can",
+      "https://polyhaven.com/a/trashbag",
+      "https://polyhaven.com/a/industrial_wall_lamp",
+      "https://polyhaven.com/a/cardboard_box_01",
+      "https://polyhaven.com/a/wooden_bucket_01",
+      "https://polyhaven.com/a/russian_food_cans_01",
+      "https://polyhaven.com/a/cigarette_case",
+      "https://polyhaven.com/a/wooden_cutting_board",
+      "https://polyhaven.com/a/wooden_spoon",
+      "https://polyhaven.com/a/food_apple_01",
+      "https://polyhaven.com/a/wooden_broom",
+      "https://polyhaven.com/a/portable_cassette_player",
+      "https://polyhaven.com/a/drain_cleaner",
+      "https://polyhaven.com/a/decrepit_wallpaper",
+      "https://polyhaven.com/a/blue_plaster_weathered",
+      "https://polyhaven.com/a/rough_plaster_broken"
+    ],
+    "license": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "Architect": "Original Russian voice performance generated with OpenAI Sound.",
+  "Soviet Fridge \"ZIL Moskva\"": {
+    "author": "seenoise (https://sketchfab.com/seenoise)",
+    "asset": "https://sketchfab.com/3d-models/soviet-fridge-zil-moskva-ea1ea4d5847b4550bc58ef4107df6f94",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Scaled and placed in apartment. Remapped UVs and packed reduced texture maps. Adapted materials and contact shading."
+  },
+  "Yard sounds": "Original location effects made with OpenAI Sound. TV static synthesized locally.",
+  "1997 BMW 750iL (E38)": {
+    "author": "supercarmodels",
+    "asset": "https://sketchfab.com/3d-models/327493267ab348ce98d60c5385798bd7",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Black finish, reduced geometry, separate boot assembly, added lining and new materials. Source contains DesireFX.COM node names and a HUMSTER3D plate. Check original rights before public distribution."
+  },
+  "1996 Volvo 850 Estate": {
+    "author": "ActsOfDoge",
+    "asset": "https://sketchfab.com/3d-models/465b48cfb4724f2282129a0be1ea4722",
+    "license": "Sketchfab Free Standard",
+    "url": "https://sketchfab.com/licenses",
+    "changes": "Ivory finish, split moving rear door, intact and shattered rear glazing, wiper, plates and luggage floor. Incorporated in the game environment only."
+  },
+  "Пулемет Максима": {
+    "author": "SatoruILY",
+    "asset": "https://sketchfab.com/3d-models/68864d18fa824144b7fa07095236331d",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Separated carriage for two in-game variants, rescaled, changed materials, integrated with the existing belt-fed game item."
+  },
+  "Offices": {
+    "author": "Poly Haven contributors",
+    "license": "CC0",
+    "url": "https://polyhaven.com/license",
+    "assets": [
+      "https://polyhaven.com/a/GreenChair_01",
+      "https://polyhaven.com/a/binder_notebook",
+      "https://polyhaven.com/a/desk_lamp_arm_01",
+      "https://polyhaven.com/a/drawer_cabinet",
+      "https://polyhaven.com/a/metal_office_desk",
+      "https://polyhaven.com/a/modern_arm_chair_01",
+      "https://polyhaven.com/a/painted_wooden_bench",
+      "https://polyhaven.com/a/painted_wooden_chair_01",
+      "https://polyhaven.com/a/painted_wooden_chair_02",
+      "https://polyhaven.com/a/potted_plant_01",
+      "https://polyhaven.com/a/potted_plant_02",
+      "https://polyhaven.com/a/potted_plant_04",
+      "https://polyhaven.com/a/sofa_02",
+      "https://polyhaven.com/a/vintage_cabinet_01",
+      "https://polyhaven.com/a/vintage_electric_kettle",
+      "https://polyhaven.com/a/vintage_wooden_drawer_01",
+      "https://polyhaven.com/a/wall_clock"
+    ],
+    "changes": "Adapted scale, placement and materials. Combined meshes, packed textures and baked contact shadows."
+  }
+}
