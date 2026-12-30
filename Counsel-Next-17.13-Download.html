@@ -1,34 +1,56 @@
-<!doctype html><html lang="ru"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Counsel Next • Players 17.13 RC1</title>
-<style>body{background:#e8e4d7;color:#173c36;margin:10vh auto;max-width:620px;padding:20px;font:18px/1.5 system-ui}main{border-block:2px solid;padding-block:25px}h1{font:52px/1 Georgia,serif;margin:20px 0}strong{font:700 14px monospace;letter-spacing:1px;color:#942c19}button,a{color:inherit;font:inherit}button{padding:10px 22px;background:#173c36;color:white;border:0;border-radius:4px;cursor:pointer}button:disabled{opacity:.6;cursor:progress}progress{width:100%;accent-color:#173c36}small{font-size:14px}code{overflow-wrap:anywhere}</style>
-<main><strong>STANDARD PROCEDURES 1.0.9</strong><h1>Двор № 17</h1>
-<p>Загрузить игровую сборку <b>17.13 RC1</b> с GitHub. Браузер соберёт один ZIP из 11 частей и проверит SHA-256. Оставьте страницу открытой до окончания загрузки.</p>
-<button id="start">Скачать Players · 342 МБ</button>
-<p aria-live="polite" id="msg">Готов к загрузке</p><progress value="0" max="11"></progress><p><a id="save" hidden>Сохранить проверенный ZIP ещё раз</a></p>
-<small><a href="https://github.com/FKusD/Counsel-Next">Инструкция на GitHub</a> · Скачанные файлы не запускаются автоматически.</small></main>
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Двор № 17 · Скачать Counsel Next</title>
+<style>
+*{box-sizing:border-box}body{background:#f2ecdc;color:#163d34;max-width:680px;margin:6vh auto;padding:20px;font:17px/1.5 system-ui}
+header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{border-block:2px solid;padding:12px 0;font:700 14px monospace;letter-spacing:1px}b{color:#9e3b24}h1{font:56px/1 Georgia,serif;margin:26px 0 16px}
+select,button,a{font:inherit;color:inherit}select,button{padding:12px;border:1px solid #163d34;border-radius:4px}select{background:transparent;max-width:100%;width:100%;margin:5px 0 18px}
+button{color:white;background:#163d34;cursor:pointer}button:disabled{opacity:.6;cursor:progress}progress{width:100%;accent-color:#163d34;margin:16px 0}
+summary{cursor:pointer}footer{margin:22px 0;border-top:1px solid;padding-top:10px;font-size:14px}code{overflow-wrap:anywhere;font-size:14px}
+</style><header><span>COUNSEL NEXT　/　17.13</span><b>STANDARD PROCEDURES 1.0.9</b></header>
+<h1>Двор № 17</h1>
+<p>Выберите одну сборку для всей команды. В RC2 те же задания, звуки и модели, что в RC1. Архив стал на 47% меньше за счёт упаковки текстур.</p>
+<label for="build">Версия Players</label><select id="build"><option value="0">RC2 · 180,4 МиБ · оптимизированная</option><option value="1">RC1 · 341,1 МиБ · предыдущая</option></select>
+<div class="row"><button id="start">Скачать Players</button><span id="msg" role="status"></span></div>
+<progress max="1" value="0"></progress>
+<a hidden id="save">Сохранить проверенный ZIP ещё раз</a>
+<p>Оставьте страницу открытой. Браузер скачает части с GitHub, проверит их и сохранит один ZIP. Распакуйте его рядом с игрой, предварительно сохранив старые mods/Counsel и override.cfg отдельно.</p>
+<details><summary>Файл и SHA-256</summary><code id="info"></code></details>
+<footer><a href="https://github.com/FKusD/Counsel-Next">Инструкция на GitHub</a> <span>Файлы не запускаются автоматически</span></footer>
 <script>
-const parts=["e05e771e57cb63c267f8d76c838750b71b0b358f4734fe7b99028115bb06f19e", "fe57783197ce9520b26b7bf72bca7d02c4af73a9c189b006d53b34061498bf19", "9a7243ff261af83e9c3e893633a8b135ad51d1dd11b3dd3d6c3a7ca62e865ba7", "88216d75ef7fc4d35f6502b5ed371ac9e6844e63e9ca7a6333eeae3f753ab4f0", "ca3beef597498efc4e2bf07d888bd96d724d28eeb0944bdf659cfa214eb72c4c", "bfd2ae1b9a8372e04563d68cacc95b6518172d837c32850b79e276afa4f84e63", "afad9422ca06e49b656316ac44a03b5ee7891d00de5ae0326bdf41be740f32c2", "83a7b5e0f2811d2bff8f795a9a42639f4a35565058a51b558fa96d02114ff535", "c79b785196333c9bdd754deb070eb7b08a96b1034e0af08396806f5760603345", "dceb05ba009f4f4c787737618e9f41074a104d3e12f74ebcec937c1c83038ed6", "f32420c6e1e36e492b14451a5f68ffca5d6449d2ddb2eda95d77f65e2c9fb28b"], base='https://raw.githubusercontent.com/FKusD/Counsel-Next/193ffee48a701472eabd645b8142bd96d443c544/parts/part-',want='ebc59c81d78fc27a54319b8ef042bb9b4c290e14b0715f9c355ee5373ec7cba9';
-const q=s=>document.querySelector(s),btn=q('#start'),msg=q('#msg'),save=q('#save'),bar=q('progress');
+const versions=[{"tag": "RC2", "size": 189163751, "parts": ["c92985fc127d2555b615ca2635d1b07f14715eb71d8fcc004d16e6e41130b0fe", "09b24f386734d32f116b9a2ad69d2eea34e35b4a3fedfd5c53a50aa7ba1f58c3", "79ea2f1931e580aa78b2ae5942227e1f4e7c340c17ed23f84197ad8a13e50e61", "37d33acacb551f7d570e12513e690c207e7e817402db6e0ea1e5658c9addbd25", "c8d0c0ba4924fa0e4f13b79adc7824e0820cda497a04497f81667d657201c77b", "0149659ce54aed461c867eadd531eaa91db87ed521a6f13289c23a05594fc71d"], "digest": "41de549580e2db4e4bcc4c1f98b4f9f5d107d171ccd1d12fa2d8b1fb249fc1a1", "commit": "f709ad35ada8fce2ea278cfd587c9b008d8eb3e5", "name": "Counsel-Next-17.13-RC2-Players.zip"}, {"tag": "RC1", "size": 357716920, "parts": ["e05e771e57cb63c267f8d76c838750b71b0b358f4734fe7b99028115bb06f19e", "fe57783197ce9520b26b7bf72bca7d02c4af73a9c189b006d53b34061498bf19", "9a7243ff261af83e9c3e893633a8b135ad51d1dd11b3dd3d6c3a7ca62e865ba7", "88216d75ef7fc4d35f6502b5ed371ac9e6844e63e9ca7a6333eeae3f753ab4f0", "ca3beef597498efc4e2bf07d888bd96d724d28eeb0944bdf659cfa214eb72c4c", "bfd2ae1b9a8372e04563d68cacc95b6518172d837c32850b79e276afa4f84e63", "afad9422ca06e49b656316ac44a03b5ee7891d00de5ae0326bdf41be740f32c2", "83a7b5e0f2811d2bff8f795a9a42639f4a35565058a51b558fa96d02114ff535", "c79b785196333c9bdd754deb070eb7b08a96b1034e0af08396806f5760603345", "dceb05ba009f4f4c787737618e9f41074a104d3e12f74ebcec937c1c83038ed6", "f32420c6e1e36e492b14451a5f68ffca5d6449d2ddb2eda95d77f65e2c9fb28b"], "digest": "ebc59c81d78fc27a54319b8ef042bb9b4c290e14b0715f9c355ee5373ec7cba9", "commit": "193ffee48a701472eabd645b8142bd96d443c544", "name": "Counsel-Next-17.13-Players.zip"}];
+const q=s=>document.querySelector(s),btn=q('#start'),msg=q('#msg'),save=q('#save'),bar=q('progress'),build=q('#build');
 const sha=async data=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),b=>b.toString(16).padStart(2,'0')).join('');
-let data, index=0, pos=0;
+let data,index,pos,v;
+function selectBuild(){
+ v=versions[Number(build.value)];index=0;pos=0;data=null;
+ if(save.href)URL.revokeObjectURL(save.href);
+ save.hidden=true;bar.value=0;bar.max=v.size;
+ btn.hidden=false;btn.disabled=false;btn.textContent='Скачать Players '+v.tag;
+ msg.textContent='Готово к загрузке';
+ q('#info').textContent=v.name+' · '+v.digest;
+}
+build.onchange=selectBuild;selectBuild();
 btn.onclick=async()=>{
- btn.disabled=true;
+ btn.disabled=true;build.disabled=true;
  try{
-  if(!window.crypto?.subtle)throw Error('Для проверки SHA-256 откройте файл в Chrome или Edge на компьютере.');
-  if(!data)data=new Uint8Array(357716920);
-  while(index<parts.length){
-   msg.textContent='Загружаю часть '+(index+1)+' из 11…';
-   const res=await fetch(base+String(index).padStart(2,'0'),{credentials:'omit'});
+  if(!window.crypto?.subtle)throw Error('Откройте файл в Chrome или Edge на компьютере.');
+  if(!data)data=new Uint8Array(v.size);
+  while(index<v.parts.length){
+   msg.textContent='Часть '+(index+1)+' из '+v.parts.length+' · '+Math.round(100*pos/v.size)+'%';
+   const url='https://raw.githubusercontent.com/FKusD/Counsel-Next/'+v.commit+'/parts/part-'+String(index).padStart(2,'0');
+   const res=await fetch(url,{credentials:'omit'});
    if(!res.ok)throw Error('GitHub · HTTP '+res.status);
    const part=new Uint8Array(await res.arrayBuffer());
-   if(await sha(part)!==parts[index])throw Error('Ошибка проверки части '+(index+1));
-   data.set(part,pos);pos+=part.length;bar.value=++index;
+   if(await sha(part)!==v.parts[index])throw Error('Ошибка проверки части '+(index+1));
+   data.set(part,pos);pos+=part.length;bar.value=pos;index++;
   }
   msg.textContent='Проверяю архив…';
-  if(pos!==data.length || await sha(data)!==want)throw Error('Проверка ZIP не пройдена.');
-  save.download='Counsel-Next-17.13-Players.zip';
+  if(pos!==v.size || await sha(data)!==v.digest)throw Error('Проверка ZIP не пройдена.');
+  save.download=v.name;
   save.href=URL.createObjectURL(new Blob([data],{type:'application/zip'}));
-  msg.textContent='Архив проверен. SHA-256 совпадает.';
+  msg.textContent=v.tag+' · SHA-256 совпадает. Архив готов.';
   save.hidden=false;btn.hidden=true;save.click();data=null;
  }catch(e){msg.textContent='Загрузка остановлена. '+e.message;btn.textContent='Повторить';btn.disabled=false;}
+ finally{build.disabled=false}
 };
 </script></html>

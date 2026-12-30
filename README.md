@@ -2,16 +2,20 @@
 
 Мод для Standard Procedures. Тестовая сборка для матчей на шестерых.
 
-## Скачать Players 17.13 RC1 · 342 МБ
+## Скачать Players 17.13
 
-**[Скачать комплект для загрузки Players](https://github.com/FKusD/Counsel-Next/archive/refs/heads/main.zip)**
+**[Скачать загрузчик RC2 и RC1](https://github.com/FKusD/Counsel-Next/archive/refs/heads/main.zip)**
 
-Распакуйте маленький ZIP, откройте файл `Counsel-Next-17.13-Download.html` в Chrome или Edge на компьютере и нажмите **Скачать Players**. Страница загрузит данные с GitHub, проверит SHA-256 и сохранит один архив `Counsel-Next-17.13-Players.zip`. Устанавливать нужно именно его.
+1. Распакуйте маленький ZIP и откройте `Counsel-Next-17.13-Download.html` в Chrome или Edge на компьютере.
+2. Выберите сборку и нажмите **Скачать Players**. У всех участников должна быть одна сборка. Обе версии показывают 17.13 в лобби.
+3. Оставьте страницу открытой. Она загрузит части с GitHub, проверит SHA-256 и сохранит игровой ZIP. Если прервалась сеть, нажмите **Повторить** в той же вкладке.
 
-После завершения сборки GitHub Actions станет доступна [прямая ссылка на ZIP](https://github.com/FKusD/Counsel-Next/releases/download/v17.13-rc1/Counsel-Next-17.13-Players.zip). Если видите 404, используйте комплект выше.
+| Сборка | Размер | Файл |
+|---|---:|---|
+| **RC2 · рекомендуется** | 180,4 МиБ | `Counsel-Next-17.13-RC2-Players.zip` |
+| RC1 · для сравнения | 341,1 МиБ | `Counsel-Next-17.13-Players.zip` |
 
-
-[Все версии](https://github.com/FKusD/Counsel-Next/releases) · [План трёх матчей](Counsel-17.13-Playtest.md)
+В RC2 изменена упаковка текстур двора, контор, мебели, машин и объявлений. Геометрия, правила, скрипты и звук совпадают с RC1. Сжатие с потерями может быть заметно вблизи. [План трёх матчей](Counsel-17.13-Playtest.md) · [Прежний загрузчик RC1](https://github.com/FKusD/Counsel-Next/archive/1d0bcd5961959c10e63e35123c088a3e08cd1cec.zip)
 
 ## Как запустить
 
@@ -24,8 +28,11 @@
 
 Для скачивания Players аккаунт GitHub не требуется. Исходная игра в архив не входит.
 
-SHA-256 архива Players
+## Контрольные суммы SHA-256
 
-`ebc59c81d78fc27a54319b8ef042bb9b4c290e14b0715f9c355ee5373ec7cba9`
+```text
+41de549580e2db4e4bcc4c1f98b4f9f5d107d171ccd1d12fa2d8b1fb249fc1a1  Counsel-Next-17.13-RC2-Players.zip
+ebc59c81d78fc27a54319b8ef042bb9b4c290e14b0715f9c355ee5373ec7cba9  Counsel-Next-17.13-Players.zip
+```
 
 Авторы моделей и условия использования указаны в `mods/Counsel/yard/credits.json`. Для [BMW 750iL от supercarmodels](https://sketchfab.com/3d-models/327493267ab348ce98d60c5385798bd7) на странице модели указана CC BY 4.0. В исходном файле встречаются и другие обозначения авторства, право загрузившего её пользователя на распространение не подтверждено.
