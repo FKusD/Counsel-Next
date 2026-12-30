@@ -2,7 +2,15 @@
 
 Мод для Standard Procedures. Тестовая сборка для матчей на шестерых.
 
-**[Скачать Players 17.13 RC1 · 342 МБ](https://github.com/FKusD/Counsel-Next/releases/download/v17.13-rc1/Counsel-Next-17.13-Players.zip)**  
+## Скачать Players 17.13 RC1 · 342 МБ
+
+**[Скачать комплект для загрузки Players](https://github.com/FKusD/Counsel-Next/archive/refs/heads/main.zip)**
+
+Распакуйте маленький ZIP, откройте файл `Counsel-Next-17.13-Download.html` в Chrome или Edge на компьютере и нажмите **Скачать Players**. Страница загрузит данные с GitHub, проверит SHA-256 и сохранит один архив `Counsel-Next-17.13-Players.zip`. Устанавливать нужно именно его.
+
+После завершения сборки GitHub Actions станет доступна [прямая ссылка на ZIP](https://github.com/FKusD/Counsel-Next/releases/download/v17.13-rc1/Counsel-Next-17.13-Players.zip). Если видите 404, используйте комплект выше.
+
+
 [Все версии](https://github.com/FKusD/Counsel-Next/releases) · [План трёх матчей](Counsel-17.13-Playtest.md)
 
 ## Как запустить
@@ -14,7 +22,7 @@
 
 Для удаления закройте игру, уберите установленные файлы и верните резервную копию. Игровой PCK остаётся без изменений.
 
-Кнопка **Code → Download ZIP** скачивает документацию. Для игры выберите архив **Players** в разделе **Releases**. Для скачивания Players аккаунт GitHub не требуется.
+Для скачивания Players аккаунт GitHub не требуется. Исходная игра в архив не входит.
 
 SHA-256 архива Players
 
