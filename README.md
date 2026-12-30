@@ -1,6 +1,6 @@
 # Counsel Next • Двор № 17
 
-Мод для Standard Procedures. Закрытое тестирование на шестерых.
+Мод для Standard Procedures. Тестовая сборка для матчей на шестерых.
 
 **[Скачать Players 17.13 RC1 · 342 МБ](https://github.com/FKusD/Counsel-Next/releases/download/v17.13-rc1/Counsel-Next-17.13-Players.zip)**  
 [Все версии](https://github.com/FKusD/Counsel-Next/releases) · [План трёх матчей](Counsel-17.13-Playtest.md)
@@ -14,8 +14,10 @@
 
 Для удаления закройте игру, уберите установленные файлы и верните резервную копию. Игровой PCK остаётся без изменений.
 
-Кнопка **Code → Download ZIP** скачивает документацию. Для игры выберите архив **Players** в разделе **Releases**. Скачивание доступно участникам репозитория после входа в GitHub.
+Кнопка **Code → Download ZIP** скачивает документацию. Для игры выберите архив **Players** в разделе **Releases**. Для скачивания Players аккаунт GitHub не требуется.
 
 SHA-256 архива Players
 
 `ebc59c81d78fc27a54319b8ef042bb9b4c290e14b0715f9c355ee5373ec7cba9`
+
+Авторы моделей и условия использования указаны в `mods/Counsel/yard/credits.json`. Для [BMW 750iL от supercarmodels](https://sketchfab.com/3d-models/327493267ab348ce98d60c5385798bd7) на странице модели указана CC BY 4.0. В исходном файле встречаются и другие обозначения авторства, право загрузившего её пользователя на распространение не подтверждено.
